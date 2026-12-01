@@ -1,0 +1,8 @@
+Seeded SQLite Backup and Restore Replay
+Copyright 2026 TheOutlandsDev
+
+This edition contains original OUTLANDS replay code, authored fictional
+fixtures, and recovery documentation.
+
+Python, its standard library, and SQLite are obtained separately and
+retain their respective terms.

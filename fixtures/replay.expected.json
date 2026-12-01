@@ -1,0 +1,41 @@
+{
+  "expected_records": [
+    {"id": "fictional-entry-a", "amount": 11},
+    {"id": "fictional-entry-b", "amount": 13},
+    {"id": "fictional-entry-c", "amount": 18}
+  ],
+  "result": {
+    "schema_version": 1,
+    "fixture_id": "fictional-sqlite-restore-v1",
+    "synthetic_fixture": true,
+    "valid": {
+      "checksum": "match",
+      "restore_created": true,
+      "sqlite_integrity": "ok",
+      "application": {
+        "record_count": 3,
+        "total": 42,
+        "record_set_matches": true
+      },
+      "outcome": "verified"
+    },
+    "damaged": {
+      "checksum": "mismatch",
+      "restore_created": false,
+      "sqlite_integrity": "not_run",
+      "application": null,
+      "outcome": "checksum_rejected"
+    },
+    "incomplete": {
+      "checksum": "match",
+      "restore_created": true,
+      "sqlite_integrity": "ok",
+      "application": {
+        "record_count": 2,
+        "total": 24,
+        "record_set_matches": false
+      },
+      "outcome": "application_state_mismatch"
+    }
+  }
+}

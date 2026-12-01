@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-sqlite-restore-v1",
+  "synthetic_fixture": true,
+  "records": [
+    {"id": "fictional-entry-a", "amount": 11},
+    {"id": "fictional-entry-b", "amount": 13},
+    {"id": "fictional-entry-c", "amount": 18}
+  ],
+  "omit_in_incomplete_backup": "fictional-entry-c"
+}
