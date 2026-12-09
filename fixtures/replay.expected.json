@@ -4,6 +4,32 @@
     {"id": "fictional-entry-b", "amount": 13},
     {"id": "fictional-entry-c", "amount": 18}
   ],
+  "service_checks": {
+    "valid": {
+      "started": true,
+      "readiness": { "status": 200, "body": { "ready": true } },
+      "entries": {
+        "status": 200,
+        "body": {
+          "records": [
+            { "id": "fictional-entry-a", "amount": 11 },
+            { "id": "fictional-entry-b", "amount": 13 },
+            { "id": "fictional-entry-c", "amount": 18 }
+          ]
+        }
+      }
+    },
+    "damaged": {
+      "started": false,
+      "readiness": null,
+      "entries": null
+    },
+    "incomplete": {
+      "started": true,
+      "readiness": { "status": 503, "body": { "ready": false } },
+      "entries": { "status": 503, "body": { "error": "ledger_not_ready" } }
+    }
+  },
   "result": {
     "schema_version": 1,
     "fixture_id": "fictional-sqlite-restore-v1",
